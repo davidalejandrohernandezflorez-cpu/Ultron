@@ -12,7 +12,7 @@ jobs:
       - env:
           KEY: ${{ secrets.KEYSTORE_B64 }}
         run: |
-          unzip -o "ultron-v3.zip"
+          unzip -o "ultron-v31.zip"
           #if [ -n "$KEY" ]; then echo "$KEY" | base64 -d > app/ultron.p12; fi
           gradle assembleDebug
       - uses: actions/upload-artifact@v4
